@@ -1,0 +1,80 @@
+[
+  {
+    "numA": 1,
+    "numB": 1,
+    "operation": "+",
+    "result": 2,
+    "status": "success",
+    "timestamp": "2/26/2026, 7:46:10 AM"
+  },
+  {
+    "numA": 1,
+    "numB": 11,
+    "operation": "*",
+    "result": 11,
+    "status": "success",
+    "timestamp": "2/26/2026, 7:46:33 AM"
+  },
+  {
+    "numA": 1,
+    "numB": 2,
+    "operation": "+",
+    "result": 3,
+    "status": "success",
+    "timestamp": "2/26/2026, 8:13:03 AM"
+  },
+  {
+    "operation": "none",
+    "result": "Failed attempt with: q, ",
+    "status": "invalid",
+    "timestamp": "2/26/2026, 8:13:15 AM"
+  },
+  {
+    "numA": 1,
+    "numB": 2,
+    "operation": "-",
+    "result": -1,
+    "status": "success",
+    "timestamp": "2/26/2026, 8:15:48 AM"
+  },
+  {
+    "numA": 1,
+    "numB": 2,
+    "operation": "+",
+    "result": 3,
+    "status": "success",
+    "timestamp": "2/26/2026, 8:18:23 AM"
+  },
+  {
+    "numA": 2,
+    "numB": 2,
+    "operation": "+",
+    "result": 4,
+    "status": "success",
+    "timestamp": "2/26/2026, 8:18:35 AM"
+  },
+  {
+    "numA": 1,
+    "numB": 2,
+    "operation": "+",
+    "result": 3,
+    "status": "success",
+    "timestamp": "2/26/2026, 8:25:40 AM"
+  },
+  {
+    "numA": 2,
+    "numB": 3,
+    "operation": "+",
+    "result": 5,
+    "status": "success",
+    "timestamp": "2/26/2026, 8:25:50 AM"
+  },
+  {
+    "numA": 22,
+    "numB": 22,
+    "operation": "/",
+    "result": 1,
+    "status": "success",
+    "timestamp": "2/26/2026, 8:28:21 AM"
+  }
+]
